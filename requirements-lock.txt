@@ -1,0 +1,19 @@
+# Verified on CPython 3.13, Linux x86_64. All wheels are bundled in the release.
+absl-py==2.5.1
+certifi==2026.10.23
+charset-normalizer==3.5.2
+etils[epath]==1.15.0
+fsspec==2026.9.0
+glfw==2.11.0
+idna==3.20
+mapbox-earcut==2.1.0
+mujoco==3.17.0
+numpy==2.5.5
+opencv-python==4.14.0.94
+PyOpenGL==3.1.10
+requests==2.34.2
+shapely==2.2.0
+typing_extensions==4.16.0
+urllib3==2.8.0
+websockets==17.4
+zipp==4.1.2

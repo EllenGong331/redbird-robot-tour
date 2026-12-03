@@ -1,0 +1,4 @@
+[
+  {"id":"welcome", "title":"接待机器人原型", "knowledge_file":"welcome.md", "allowed_gestures":["wave","nod"], "fallback_audio":"../audio/welcome.wav"},
+  {"id":"simulation", "title":"轮式机器人仿真", "knowledge_file":"simulation.md", "allowed_gestures":["nod","point_right"], "fallback_audio":"../audio/simulation.wav"}
+]

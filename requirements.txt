@@ -1,0 +1,9 @@
+opencv-python>=4.8,<5
+
+mujoco>=3.2,<4
+
+requests>=2.32,<3
+
+mapbox-earcut>=2.0,<3
+
+shapely>=2,<3

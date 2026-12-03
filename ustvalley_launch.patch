@@ -1,0 +1,29 @@
+diff --git a/src/client/game.ts b/src/client/game.ts
+index 357fc50..2a8cbbd 100644
+--- a/src/client/game.ts
++++ b/src/client/game.ts
+@@ -35,6 +35,7 @@ import {
+   passageMarkers,
+ } from "../shared/passages";
+ import {
++  canStand,
+   contains,
+   move,
+   nearbyPortals,
+@@ -247,8 +248,15 @@ export class CampusScene extends Phaser.Scene {
+       this.bridge.progress.snapshot.progress.discovered,
+     );
+     makeStudentAvatar(this);
++    const params = new URLSearchParams(window.location.search);
++    const requested = this.world.scenes.find((s) => s.id === params.get("scene"));
++    const launch = requested && {
++      x: params.has("x") ? Number(params.get("x")) : requested.spawns[0].x,
++      y: params.has("y") ? Number(params.get("y")) : requested.spawns[0].y,
++    };
+     const location = this.bridge.progress.snapshot.progress.location;
+-    if (location) this.enterScene(location.sceneId, location);
++    if (requested && launch && canStand(requested, launch)) this.enterScene(requested.id, launch);
++    else if (location) this.enterScene(location.sceneId, location);
+     else this.restartWalk();
+   }
+   restartWalk() {

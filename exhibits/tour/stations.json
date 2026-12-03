@@ -1,0 +1,8 @@
+[
+ {"id":"P1","title":"3D 打印机工坊","knowledge_file":"P1.md","motion_hint":"必须用 right_hand_path：右手代表喷嘴，在水平面逐行往返扫描，并略微抬高模拟逐层堆叠。至少 6 个轨迹点；由你生成轨迹。"},
+ {"id":"P2","title":"机器人调试区","knowledge_file":"P2.md","motion_hint":"根据讲解生成双臂或单臂的上肢关键帧，示意传感、关节调试与逐步验证。"},
+ {"id":"P3","title":"科研项目展示","knowledge_file":"P3.md","motion_hint":"根据生成的演示项目内容自行设计说明性上肢关键帧。"},
+ {"id":"P4","title":"演播室","knowledge_file":"P4.md","motion_hint":"自行生成构图、镜头范围或灯光布置的上肢示意关键帧，不假定展品方位。"},
+ {"id":"P5","title":"工位布置与红鸟标志","knowledge_file":"P5.md","motion_hint":"自行生成开放协作、工位排列和展翼意象的温和上肢关键帧。"},
+ {"id":"P6","title":"红鸟硕士项目","knowledge_file":"P6.md","motion_hint":"自行生成跨学科协作、汇聚和邀请提问的上肢关键帧。"}
+]
