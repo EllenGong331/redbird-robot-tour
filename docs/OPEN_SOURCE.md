@@ -7,7 +7,8 @@
 推荐 Ubuntu 22.04/24.04 桌面、Linux x86_64、Python 3.13，摄像头及支持 PulseAudio 的扬声器和麦克风。系统自带 Python 可能低于要求，请预先安装兼容 Python；下述脚本不会替换系统 Python。
 
 ```bash
-cd <git-clone-得到的项目目录>
+git clone https://github.com/EllenGong331/redbird-robot-tour.git
+cd redbird-robot-tour
 # 已有兼容 Python 时安装系统图形、音频和 GUI 库：
 bash setup_source.sh --system-deps
 # 使用其他兼容 Python 可指定绝对路径：
